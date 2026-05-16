@@ -1,0 +1,5 @@
+C:\Users\duart\OneDrive\Desktop\Tarea3_GestionEmpleados_C12585\RestauranteReservas\Model\obj\Debug\net472\Model.csproj.AssemblyReference.cache
+C:\Users\duart\OneDrive\Desktop\Tarea3_GestionEmpleados_C12585\RestauranteReservas\Model\obj\Debug\net472\Model.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\duart\OneDrive\Desktop\Tarea3_GestionEmpleados_C12585\RestauranteReservas\Model\obj\Debug\net472\Model.AssemblyInfoInputs.cache
+C:\Users\duart\OneDrive\Desktop\Tarea3_GestionEmpleados_C12585\RestauranteReservas\Model\obj\Debug\net472\Model.AssemblyInfo.cs
+C:\Users\duart\OneDrive\Desktop\Tarea3_GestionEmpleados_C12585\RestauranteReservas\Model\obj\Debug\net472\Model.csproj.CoreCompileInputs.cache

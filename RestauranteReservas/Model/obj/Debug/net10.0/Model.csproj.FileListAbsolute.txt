@@ -1,0 +1,11 @@
+C:\Users\duart\OneDrive\Desktop\Tarea3_GestionEmpleados_C12585\RestauranteReservas\Model\bin\Debug\net10.0\Model.deps.json
+C:\Users\duart\OneDrive\Desktop\Tarea3_GestionEmpleados_C12585\RestauranteReservas\Model\bin\Debug\net10.0\Model.dll
+C:\Users\duart\OneDrive\Desktop\Tarea3_GestionEmpleados_C12585\RestauranteReservas\Model\bin\Debug\net10.0\Model.pdb
+C:\Users\duart\OneDrive\Desktop\Tarea3_GestionEmpleados_C12585\RestauranteReservas\Model\obj\Debug\net10.0\Model.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\duart\OneDrive\Desktop\Tarea3_GestionEmpleados_C12585\RestauranteReservas\Model\obj\Debug\net10.0\Model.AssemblyInfoInputs.cache
+C:\Users\duart\OneDrive\Desktop\Tarea3_GestionEmpleados_C12585\RestauranteReservas\Model\obj\Debug\net10.0\Model.AssemblyInfo.cs
+C:\Users\duart\OneDrive\Desktop\Tarea3_GestionEmpleados_C12585\RestauranteReservas\Model\obj\Debug\net10.0\Model.csproj.CoreCompileInputs.cache
+C:\Users\duart\OneDrive\Desktop\Tarea3_GestionEmpleados_C12585\RestauranteReservas\Model\obj\Debug\net10.0\Model.dll
+C:\Users\duart\OneDrive\Desktop\Tarea3_GestionEmpleados_C12585\RestauranteReservas\Model\obj\Debug\net10.0\refint\Model.dll
+C:\Users\duart\OneDrive\Desktop\Tarea3_GestionEmpleados_C12585\RestauranteReservas\Model\obj\Debug\net10.0\Model.pdb
+C:\Users\duart\OneDrive\Desktop\Tarea3_GestionEmpleados_C12585\RestauranteReservas\Model\obj\Debug\net10.0\ref\Model.dll

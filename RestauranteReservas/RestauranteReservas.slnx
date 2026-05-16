@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="BL/BL.csproj" Id="92ee9a38-b234-4d55-820c-5de98f783011" />
+  <Project Path="DA/DA.csproj" Id="904a57af-26fe-4807-b253-d4f45fcd922f" />
+  <Project Path="Model/Model.csproj" Id="a4a90fdb-2397-43b7-8716-c0536a64bc21" />
+  <Project Path="UI/UI.csproj" Id="ab78d067-d90d-4ca6-9fab-78d391ead0f6" />
+</Solution>

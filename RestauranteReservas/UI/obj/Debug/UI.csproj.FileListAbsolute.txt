@@ -1,0 +1,4 @@
+C:\Users\duart\OneDrive\Desktop\Tarea3_GestionEmpleados_C12585\RestauranteReservas\UI\obj\Debug\UI.csproj.AssemblyReference.cache
+C:\Users\duart\OneDrive\Desktop\Tarea3_GestionEmpleados_C12585\RestauranteReservas\UI\obj\Debug\UI.Properties.Resources.resources
+C:\Users\duart\OneDrive\Desktop\Tarea3_GestionEmpleados_C12585\RestauranteReservas\UI\obj\Debug\UI.csproj.GenerateResource.cache
+C:\Users\duart\OneDrive\Desktop\Tarea3_GestionEmpleados_C12585\RestauranteReservas\UI\obj\Debug\UI.csproj.CoreCompileInputs.cache

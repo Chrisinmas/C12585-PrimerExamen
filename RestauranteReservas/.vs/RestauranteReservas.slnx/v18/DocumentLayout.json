@@ -1,0 +1,129 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\duart\\OneDrive\\Desktop\\C12585-PrimerExamen\\RestauranteReservas\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AB78D067-D90D-4CA6-9FAB-78D391EAD0F6}|UI\\UI.csproj|c:\\users\\duart\\onedrive\\desktop\\c12585-primerexamen\\restaurantereservas\\ui\\forms\\frmprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB78D067-D90D-4CA6-9FAB-78D391EAD0F6}|UI\\UI.csproj|solutionrelative:ui\\forms\\frmprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB78D067-D90D-4CA6-9FAB-78D391EAD0F6}|UI\\UI.csproj|C:\\Users\\duart\\OneDrive\\Desktop\\C12585-PrimerExamen\\RestauranteReservas\\ui\\forms\\frmprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{AB78D067-D90D-4CA6-9FAB-78D391EAD0F6}|UI\\UI.csproj|solutionrelative:ui\\forms\\frmprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB78D067-D90D-4CA6-9FAB-78D391EAD0F6}|UI\\UI.csproj|c:\\users\\duart\\onedrive\\desktop\\c12585-primerexamen\\restaurantereservas\\ui\\forms\\frmprincipal.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB78D067-D90D-4CA6-9FAB-78D391EAD0F6}|UI\\UI.csproj|solutionrelative:ui\\forms\\frmprincipal.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{904A57AF-26FE-4807-B253-D4F45FCD922F}|DA\\DA.csproj|c:\\users\\duart\\onedrive\\desktop\\c12585-primerexamen\\restaurantereservas\\da\\conexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{904A57AF-26FE-4807-B253-D4F45FCD922F}|DA\\DA.csproj|solutionrelative:da\\conexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{904A57AF-26FE-4807-B253-D4F45FCD922F}|DA\\DA.csproj|c:\\users\\duart\\onedrive\\desktop\\c12585-primerexamen\\restaurantereservas\\da\\mesada.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{904A57AF-26FE-4807-B253-D4F45FCD922F}|DA\\DA.csproj|solutionrelative:da\\mesada.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FrmPrincipal.cs",
+              "DocumentMoniker": "C:\\Users\\duart\\OneDrive\\Desktop\\C12585-PrimerExamen\\RestauranteReservas\\UI\\Forms\\FrmPrincipal.cs",
+              "RelativeDocumentMoniker": "UI\\Forms\\FrmPrincipal.cs",
+              "ToolTip": "C:\\Users\\duart\\OneDrive\\Desktop\\C12585-PrimerExamen\\RestauranteReservas\\UI\\Forms\\FrmPrincipal.cs",
+              "RelativeToolTip": "UI\\Forms\\FrmPrincipal.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAswDAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T01:40:58.526Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Conexion.cs",
+              "DocumentMoniker": "C:\\Users\\duart\\OneDrive\\Desktop\\C12585-PrimerExamen\\RestauranteReservas\\DA\\Conexion.cs",
+              "RelativeDocumentMoniker": "DA\\Conexion.cs",
+              "ToolTip": "C:\\Users\\duart\\OneDrive\\Desktop\\C12585-PrimerExamen\\RestauranteReservas\\DA\\Conexion.cs",
+              "RelativeToolTip": "DA\\Conexion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T01:32:25.4Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MesaDA.cs",
+              "DocumentMoniker": "C:\\Users\\duart\\OneDrive\\Desktop\\C12585-PrimerExamen\\RestauranteReservas\\DA\\MesaDA.cs",
+              "RelativeDocumentMoniker": "DA\\MesaDA.cs",
+              "ToolTip": "C:\\Users\\duart\\OneDrive\\Desktop\\C12585-PrimerExamen\\RestauranteReservas\\DA\\MesaDA.cs",
+              "RelativeToolTip": "DA\\MesaDA.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAIwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T01:23:49.938Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FrmPrincipal.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\duart\\OneDrive\\Desktop\\C12585-PrimerExamen\\RestauranteReservas\\UI\\Forms\\FrmPrincipal.Designer.cs",
+              "RelativeDocumentMoniker": "UI\\Forms\\FrmPrincipal.Designer.cs",
+              "ToolTip": "C:\\Users\\duart\\OneDrive\\Desktop\\C12585-PrimerExamen\\RestauranteReservas\\UI\\Forms\\FrmPrincipal.Designer.cs",
+              "RelativeToolTip": "UI\\Forms\\FrmPrincipal.Designer.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAAAD0AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T01:22:35.301Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FrmPrincipal.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\duart\\OneDrive\\Desktop\\C12585-PrimerExamen\\RestauranteReservas\\UI\\Forms\\FrmPrincipal.cs",
+              "RelativeDocumentMoniker": "UI\\Forms\\FrmPrincipal.cs",
+              "ToolTip": "C:\\Users\\duart\\OneDrive\\Desktop\\C12585-PrimerExamen\\RestauranteReservas\\UI\\Forms\\FrmPrincipal.cs [Dise\u00F1o]",
+              "RelativeToolTip": "UI\\Forms\\FrmPrincipal.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T01:22:19.099Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
